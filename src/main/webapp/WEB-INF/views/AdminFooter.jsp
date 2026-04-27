@@ -1,0 +1,49 @@
+<footer class="footer">
+  <div class="d-sm-flex justify-content-center justify-content-sm-between">
+    
+    <!-- Left Side -->
+    <span class="text-muted text-center text-sm-left d-block d-sm-inline-block">
+      © 2026 <b>Codeverse</b>. All rights reserved.
+    </span>
+
+    <!-- Right Side -->
+    <span class="float-none float-sm-right d-block mt-1 mt-sm-0 text-center">
+      Made with <i class="ti-heart text-danger ms-1"></i> by <b>Prince Karmur</b>
+    </span>
+
+  </div>
+</footer>
+
+
+<script src="assets/vendors/js/vendor.bundle.base.js"></script>
+	<!-- endinject -->
+	<!-- Plugin js for this page -->
+	<script src="assets/vendors/chart.js/chart.umd.js"></script>
+ <script src="https://cdn.datatables.net/2.3.7/js/dataTables.js"></script>
+	<script src="https://cdn.datatables.net/buttons/3.2.6/js/dataTables.buttons.js"></script>
+	<script src="https://cdn.datatables.net/buttons/3.2.6/js/buttons.dataTables.js"></script>
+	
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/pdfmake.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/vfs_fonts.js"></script>
+	<script src="https://cdn.datatables.net/buttons/3.2.6/js/buttons.html5.min.js"></script>
+	<script src="https://cdn.datatables.net/buttons/3.2.6/js/buttons.print.min.js"></script>
+
+
+
+	<script src="assets/js/dataTables.select.min.js"></script>
+	<!-- End plugin js for this page -->
+	<!-- inject:js -->
+	<script src="assets/js/off-canvas.js"></script>
+	<script src="assets/js/template.js"></script>
+	<script src="assets/js/settings.js"></script>
+	<script src="assets/js/todolist.js"></script>
+	<!-- endinject -->
+	<!-- Custom js for this page-->
+	<script src="assets/js/jquery.cookie.js" type="text/javascript"></script>
+	<script src="assets/js/dashboard.js"></script>
+	<!-- <script src="assets/js/Chart.roundedBarCharts.js"></script> -->
+	
+
+ 
+ 
